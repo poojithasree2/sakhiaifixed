@@ -1,0 +1,33 @@
+# =============================================================================
+# SakhiAI — Python dependencies
+# =============================================================================
+# Install everything with:
+#   pip install -r requirements.txt
+#
+# Python 3.10+ is required (google-genai and Streamlit both need it).
+# For voice input you also need ffmpeg on your system PATH:
+#   macOS:   brew install ffmpeg
+#   Ubuntu:  sudo apt install ffmpeg
+#   Windows: https://ffmpeg.org/download.html  (add to PATH)
+# =============================================================================
+
+# --- Streamlit UI framework --------------------------------------------------
+streamlit>=1.35.0
+
+# --- Google Gemini (unified SDK, replaces deprecated google-generativeai) ----
+google-genai>=1.0.0
+
+# --- Speech-to-text (Whisper runs 100 % locally, no audio sent anywhere) -----
+openai-whisper>=20231117
+# Whisper needs a working PyTorch installation.  The CPU-only wheel is
+# sufficient for a demo laptop; remove "+cpu" if you have a CUDA GPU.
+torch>=2.2.0
+
+# --- Data handling -----------------------------------------------------------
+pandas>=2.2.0
+
+# --- Environment variable loading (.env files) --------------------------------
+python-dotenv>=1.0.0
+
+# --- NumPy (transitive Whisper / pandas dep, pinned for reproducibility) -----
+numpy>=1.26.0

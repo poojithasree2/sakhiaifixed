@@ -1,0 +1,32 @@
+# Secrets — never commit
+.env
+.streamlit/secrets.toml
+
+# SQLite database (generated at runtime)
+data/*.db
+data/*.db-shm
+data/*.db-wal
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Whisper model cache (~100 MB+ on first download)
+~/.cache/whisper/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+*.swp
+*.swo
+.idea/
+.vscode/
